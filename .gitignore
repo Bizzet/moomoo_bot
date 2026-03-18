@@ -1,0 +1,28 @@
+# Environment
+.env
+.venv/
+venv/
+
+# Python
+__pycache__/
+*.pyc
+*.pyo
+*.egg-info/
+dist/
+build/
+
+# Data files (generated at runtime)
+ib_prices.json
+trade_outputs/
+scrape/discord_context/
+scrape/discord_messages_*.json
+scrape/discord.json
+scrape/ticker_messages.json
+scrape/ticker_levels.json
+
+# IDE
+.vscode/
+.idea/
+*.swp
+*.swo
+.DS_Store
