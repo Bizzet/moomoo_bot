@@ -1,0 +1,14 @@
+Trade Log - 2025-12-24 18:23:19
+==================================================
+
+Market Snapshot (HK.00700):
+(0,        code  ... overnight_amplitude
+0  HK.00700  ...                 N/A
+
+[1 rows x 142 columns])
+
+Order Result:
+(0,        code stock_name  ... trail_spread currency
+0  HK.00700    TENCENT  ...          N/A      HKD
+
+[1 rows x 22 columns])

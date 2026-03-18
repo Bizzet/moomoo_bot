@@ -1,0 +1,267 @@
+[
+  {
+    "ticker": "AIRE",
+    "levels": ".63 then .65 then .6740 then .70 then .72 then .74 then .76",
+    "holdPrice": ".63"
+  },
+  {
+    "ticker": "AMCI",
+    "levels": "9.00 then 9.50 then 10.28 then 11.16 then 11.86 then 12.20 then 12.74",
+    "holdPrice": "9.00"
+  },
+  {
+    "ticker": "ASTI",
+    "levels": "6.15 then 6.30 then 6.60 then 6.90 then 7.15 then 7.45 then 7.72 then 8.40",
+    "holdPrice": "6.15"
+  },
+  {
+    "ticker": "ATMV",
+    "levels": "",
+    "holdPrice": "13.30"
+  },
+  {
+    "ticker": "AZI",
+    "levels": "3.50 then 3.85 then 4.00 then 4.12 then 4.30 then 4.55 then 4.65 then 4.90",
+    "holdPrice": "3.25"
+  },
+  {
+    "ticker": "BBLG",
+    "levels": "2.20 then 2.35 then 2.45 then 2.52 then 2.58 then 2.72 then 2.82 then 2.90",
+    "holdPrice": "2.20"
+  },
+  {
+    "ticker": "BDRX",
+    "levels": "10.00 then 10.25 then 11.40 then 12.80 then 14.58 then 15.55 then 17.05",
+    "holdPrice": "10.00"
+  },
+  {
+    "ticker": "CETX",
+    "levels": "3.35 then 3.45 then 3.65 then 3.73 then 3.82 then 4.00 then 4.21 then 4.35 then 4.42 then 4.50 then 4.67 then 4.85 then 5.00 then 5.80 then 6.00 then 6.30 then 6.60 then 6.85 then 7.21 then 7.45 then 7.90 then 9.10 then 10.00 then 10.53 then 11.47 then 12.20 then 12.45 then 13.30",
+    "holdPrice": "3.35"
+  },
+  {
+    "ticker": "CMCT",
+    "levels": "3.95 then 4.10 then 4.35 then 4.50",
+    "holdPrice": "3.95"
+  },
+  {
+    "ticker": "DRMA",
+    "levels": "3.15 then 3.35 then 3.50 then 3.75 then 3.90",
+    "holdPrice": "3.15"
+  },
+  {
+    "ticker": "ELAB",
+    "levels": "",
+    "holdPrice": "6.00"
+  },
+  {
+    "ticker": "ELOG",
+    "levels": "2.10 then 2.30 then 2.42 then 2.50 then 2.65 then 2.81",
+    "holdPrice": "2.10"
+  },
+  {
+    "ticker": "FJET",
+    "levels": "10.30 then 11.59 then 12.00 then 13.15 then 13.70 then 14.55 then 15.66 then 16.79 then 17.72",
+    "holdPrice": "10.30"
+  },
+  {
+    "ticker": "HIHO",
+    "levels": "1.10 then 1.17 then 1.22 then 1.26 then 1.30 then 1.35 then 1.43 then 1.50",
+    "holdPrice": "1.10"
+  },
+  {
+    "ticker": "HWH",
+    "levels": "2.40 then 2.50 then 2.63 then 2.80 then 3.00",
+    "holdPrice": "2.40"
+  },
+  {
+    "ticker": "HXHX",
+    "levels": ".50 then .53 then .56 then .58 then .61 then .63 then .90 then .94 then 1.00 then 1.04 then 1.08 then 1.11 then 1.14 then 1.18 then 1.19 then 1.25 then 1.30 then 1.37 then 1.45 then 1.53 then 1.57",
+    "holdPrice": ".50"
+  },
+  {
+    "ticker": "HYMC",
+    "levels": "20.00 then 20.45 then 22.00 then 23.35 then 25.00 then 27.00",
+    "holdPrice": "22.00"
+  },
+  {
+    "ticker": "IBIO",
+    "levels": "1.80 then 1.93 then 2.00 then 2.07 then 2.20 then 2.33 then 2.41 then 2.50 then 2.75",
+    "holdPrice": "1.80"
+  },
+  {
+    "ticker": "INDP",
+    "levels": "3.20 then 3.41 then 3.50 then 3.70",
+    "holdPrice": "3.20"
+  },
+  {
+    "ticker": "IOTR",
+    "levels": "4.10 then 4.30 then 4.50 then 4.75 then 5.00",
+    "holdPrice": "4.10"
+  },
+  {
+    "ticker": "IRBT",
+    "levels": "4.00 then 4.18 then 4.30 then 4.48 then 4.59",
+    "holdPrice": "4.00"
+  },
+  {
+    "ticker": "JFBR",
+    "levels": "2.00 then 2.05 then 2.15 then 2.24 then 2.35",
+    "holdPrice": "2.00"
+  },
+  {
+    "ticker": "JTAI",
+    "levels": "1.50 then 1.65 then 1.74 then 1.85 then 1.93",
+    "holdPrice": "1.50"
+  },
+  {
+    "ticker": "JZXN",
+    "levels": "2.35 then 2.50 then 2.63 then 2.75 then 2.84",
+    "holdPrice": "2.35"
+  },
+  {
+    "ticker": "KITT",
+    "levels": "",
+    "holdPrice": ""
+  },
+  {
+    "ticker": "LNKS",
+    "levels": ".48 then .50 then .53 then .5460 then .56 then .59",
+    "holdPrice": ".48"
+  },
+  {
+    "ticker": "MWG",
+    "levels": ".40 then .43 then .45 then .47 then .48 then .50 then .53",
+    "holdPrice": ".40"
+  },
+  {
+    "ticker": "NCL",
+    "levels": ".26 then .28 then .30 then .32 then .34 then .35",
+    "holdPrice": ".26"
+  },
+  {
+    "ticker": "NCPL",
+    "levels": "1.00 then 1.04 then 1.08 then 1.11 then 1.17 then 1.20 then 1.24 then 1.30 then 1.35 then 1.40",
+    "holdPrice": "1.00"
+  },
+  {
+    "ticker": "OCG",
+    "levels": "3.75 then 3.85 then 4.00 then 4.20 then 4.35 then 4.50 then 4.85",
+    "holdPrice": "3.75"
+  },
+  {
+    "ticker": "OPTX",
+    "levels": "2.40 then 2.55 then 2.75 then 2.85 then 3.00 then 3.11 then 3.20 then 3.30 then 3.50",
+    "holdPrice": "2.55"
+  },
+  {
+    "ticker": "PBM",
+    "levels": "2.04 then 2.12 then 2.23 then 2.33 then 2.40 then 2.50",
+    "holdPrice": "2.04"
+  },
+  {
+    "ticker": "PCLA",
+    "levels": ".21 then .23 then .2370 then .25 then .2930 then .30 then .32 then .3295 then .34 then .36 then 28",
+    "holdPrice": ".21"
+  },
+  {
+    "ticker": "RPTX",
+    "levels": "",
+    "holdPrice": ""
+  },
+  {
+    "ticker": "SIDU",
+    "levels": "1.70 then 1.81 then 1.90 then 1.93 then 2.05",
+    "holdPrice": "1.50"
+  },
+  {
+    "ticker": "SMX",
+    "levels": "200 then 207 then 213 then 223 then 230 then 250 then 275 then 300 then 315 then 345 then 350 then 373 then 383 then 400 then 425 then 443 then 465.94 then 500",
+    "holdPrice": "200"
+  },
+  {
+    "ticker": "SNTI",
+    "levels": "3.00 then 3.05 then 3.08 then 3.25 then 3.31 then 3.46 then 3.60 then 3.75",
+    "holdPrice": "3.00"
+  },
+  {
+    "ticker": "SOBR",
+    "levels": "2.15 then 2.20 then 2.35 then 2.50 then 2.63",
+    "holdPrice": "2.15"
+  },
+  {
+    "ticker": "SUGP",
+    "levels": "8.50 then 9.00 then 9.29 then 9.45 then 9.79",
+    "holdPrice": "8.50"
+  },
+  {
+    "ticker": "TDIC",
+    "levels": "",
+    "holdPrice": ""
+  },
+  {
+    "ticker": "TGL",
+    "levels": "60.00 then 64 then 68.16 then 70 then 76.30 then 79 then 81 then 85 then 87.50 then 90.55",
+    "holdPrice": "60.00"
+  },
+  {
+    "ticker": "TIVC",
+    "levels": "2.35 then 2.50 then 2.70 then 2.83 then 3.00",
+    "holdPrice": "2.35"
+  },
+  {
+    "ticker": "TNMG",
+    "levels": "3.25 then 3.50 then 3.83 then 4.00",
+    "holdPrice": "3.25"
+  },
+  {
+    "ticker": "TORO",
+    "levels": "",
+    "holdPrice": "5.20"
+  },
+  {
+    "ticker": "TRIB",
+    "levels": "1.15 then 1.22 then 1.25 then 1.30 then 1.35 then 1.45 then 1.55",
+    "holdPrice": "1.15"
+  },
+  {
+    "ticker": "TWG",
+    "levels": "10.50 then 11.37 then 12.00 then 12.79 then 14.12 then 14.45 then 15.61",
+    "holdPrice": "10.50"
+  },
+  {
+    "ticker": "TWNP",
+    "levels": "1.75 then 1.85 then 2.00 then 2.07 then 2.18 then 2.37",
+    "holdPrice": "1.75"
+  },
+  {
+    "ticker": "VMAR",
+    "levels": ".31 then .33 then .35 then .36 then .38",
+    "holdPrice": ".31"
+  },
+  {
+    "ticker": "VOR",
+    "levels": "11.00 then 11.72 then 12.47 then 13.00 then 13.20 then 13.40 then 14.00 then 14.45 then 15.00 then 15.72 then 16.68 then 17.64 then 18.67",
+    "holdPrice": "11.00"
+  },
+  {
+    "ticker": "WHLR",
+    "levels": "6.00 then 6.35 then 6.65 then 6.94",
+    "holdPrice": "6.00"
+  },
+  {
+    "ticker": "WKHS",
+    "levels": "12.50 then 13.30 then 14.00 then 14.27 then 14.78 then 15.39 then 16.02 then 16.55 then 17.45 then 18.60 then 19.54 then 20.17",
+    "holdPrice": "12.50"
+  },
+  {
+    "ticker": "WVE",
+    "levels": "10 then 10.42 then 11 then 11.35 then 12.30 then 13.00 then 13.50 then 14.45 then 14.80 then 15.27 then 15.51 then 16.44 then 18.05 then 19.98 then 20.37 then 21.12 then 21.78 then 23.43 then 23.76",
+    "holdPrice": "16.44"
+  },
+  {
+    "ticker": "XCUR",
+    "levels": "8.60 then 9.00 then 9.17 then 9.88 then 10.48 then 11.01 then 11.88 then 12.15",
+    "holdPrice": "8.60"
+  }
+]

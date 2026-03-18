@@ -1,0 +1,4 @@
+Trade Log - 2025-12-24 18:25:26
+==================================================
+
+Failed to retrieve market snapshot: No right to get the quote for US.SPY, please check the ETFs of US Market quote right
