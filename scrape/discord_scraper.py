@@ -12,10 +12,15 @@ from typing import Any
 
 from playwright.async_api import Browser, BrowserContext, Page, async_playwright
 
-# Allow imports from parent directory
-sys.path.insert(0, os.path.dirname(os.path.dirname(os.path.abspath(__file__))))
+# Allow imports from parent and sibling directories
+_SCRAPE_DIR = os.path.dirname(os.path.abspath(__file__))
+_PROJECT_ROOT = os.path.dirname(_SCRAPE_DIR)
+sys.path.insert(0, _PROJECT_ROOT)
+sys.path.insert(0, _SCRAPE_DIR)
 import config
 from logger import get_logger
+from parse_tickers import parse_messages, combine_content
+from filter_levels import filter_ticker_levels
 
 log = get_logger("scraper")
 
@@ -215,6 +220,47 @@ class DiscordScraper:
             except Exception as e:
                 log.warning(f"Could not load existing messages: {e}")
 
+    def run_parse_filter(self) -> None:
+        """Run parse_tickers → filter_levels on the current messages file."""
+        scrape_dir = os.path.dirname(os.path.abspath(__file__))
+        project_root = os.path.dirname(scrape_dir)
+
+        try:
+            # Step 1: parse tickers from scraped messages
+            ticker_messages = parse_messages(self.output_file)
+            if not ticker_messages:
+                log.info("Parse: no tickers found in messages")
+                return
+
+            # Combine content per ticker and write ticker_messages.json
+            ticker_data = {t: combine_content(msgs) for t, msgs in sorted(ticker_messages.items())}
+            ticker_messages_file = os.path.join(scrape_dir, "ticker_messages.json")
+            with open(ticker_messages_file, "w", encoding="utf-8") as f:
+                json.dump(ticker_data, f, indent=2, ensure_ascii=False)
+            log.info(f"Parse: {len(ticker_data)} tickers → {ticker_messages_file}")
+
+            # Step 2: filter levels from ticker messages
+            ticker_levels = filter_ticker_levels(ticker_messages_file)
+            if not ticker_levels:
+                log.info("Filter: no levels extracted")
+                return
+
+            # Write ticker_levels.json in scrape dir
+            ticker_levels_file = os.path.join(scrape_dir, "ticker_levels.json")
+            entries = list(ticker_levels.values())
+            with open(ticker_levels_file, "w", encoding="utf-8") as f:
+                json.dump(entries, f, indent=2, ensure_ascii=False)
+
+            # Write levels.json in project root for the trading bot
+            levels_file = os.path.join(project_root, config.LEVELS_FILE)
+            with open(levels_file, "w", encoding="utf-8") as f:
+                json.dump(entries, f, indent=2, ensure_ascii=False)
+
+            log.info(f"Filter: {len(entries)} tickers with levels → {levels_file}")
+
+        except Exception as e:
+            log.error(f"Parse/filter pipeline error: {e}", exc_info=True)
+
     async def run(self, check_interval: int | None = None) -> None:
         """Main method to continuously monitor and scrape new messages."""
         if check_interval is None:
@@ -242,6 +288,7 @@ class DiscordScraper:
                 if initial_messages:
                     await self.save_messages(initial_messages, append=True)
                     log.info(f"Found {len(initial_messages)} initial messages")
+                    self.run_parse_filter()
                 else:
                     log.info("No new messages found initially")
 
@@ -261,6 +308,7 @@ class DiscordScraper:
                                 author = msg.get("author", "Unknown")
                                 content = msg.get("content", "")[:200]
                                 log.debug(f"  {author}: {content}")
+                            self.run_parse_filter()
 
                     except Exception as e:
                         log.error(f"Error during message check: {e}", exc_info=True)
